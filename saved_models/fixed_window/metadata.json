@@ -1,0 +1,71 @@
+{
+  "stage": "fixed_window",
+  "source_notebook": "02_fixed_window_baselines_and_models.ipynb",
+  "parquet": "clean_first3_next3.parquet",
+  "split": "90% train / 10% group-val (StratifiedGroupKFold n_splits=10, family_id)",
+  "n_train_rows": 11932,
+  "n_val_rows": 1327,
+  "n_val_eval_rows": 1327,
+  "models": {
+    "b3_emotion_logreg": {
+      "file": "b3_emotion_logreg.joblib",
+      "feature_matrix": "xb3",
+      "thresh_main": 0.46,
+      "thresh_onset": 0.46,
+      "val_pr_auc": 0.2176,
+      "val_roc_auc": 0.6361,
+      "val_onset_pr_auc": 0.1594,
+      "val_onset_roc_auc": 0.611
+    },
+    "m1_logreg_tfidf": {
+      "file": "m1_logreg_tfidf.joblib",
+      "feature_matrix": "xs",
+      "thresh_main": 0.5,
+      "thresh_onset": 0.5,
+      "val_pr_auc": 0.233,
+      "val_roc_auc": 0.6852,
+      "val_onset_pr_auc": 0.1755,
+      "val_onset_roc_auc": 0.6707
+    },
+    "m2_calibrated_linearsvm": {
+      "file": "m2_calibrated_linearsvm.joblib",
+      "feature_matrix": "xcs",
+      "thresh_main": 0.14,
+      "thresh_onset": 0.11,
+      "val_pr_auc": 0.2556,
+      "val_roc_auc": 0.6922,
+      "val_onset_pr_auc": 0.1772,
+      "val_onset_roc_auc": 0.6747
+    },
+    "m3_histgb": {
+      "file": "m3_histgb.joblib",
+      "feature_matrix": "xc",
+      "thresh_main": 0.6,
+      "thresh_onset": 0.5,
+      "val_pr_auc": 0.2282,
+      "val_roc_auc": 0.6903,
+      "val_onset_pr_auc": 0.2083,
+      "val_onset_roc_auc": 0.6775
+    },
+    "complement_nb": {
+      "file": "complement_nb.joblib",
+      "feature_matrix": "xnb",
+      "thresh_main": 0.52,
+      "thresh_onset": 0.48,
+      "val_pr_auc": 0.1776,
+      "val_roc_auc": 0.6712,
+      "val_onset_pr_auc": 0.1486,
+      "val_onset_roc_auc": 0.6632
+    },
+    "m1_v2b_logreg_svd": {
+      "file": "m1_v2b_logreg_svd.joblib",
+      "feature_matrix": "xcs",
+      "thresh_main": 0.54,
+      "thresh_onset": 0.5,
+      "val_pr_auc": 0.2526,
+      "val_roc_auc": 0.6905,
+      "val_onset_pr_auc": 0.1755,
+      "val_onset_roc_auc": 0.6733
+    }
+  }
+}
