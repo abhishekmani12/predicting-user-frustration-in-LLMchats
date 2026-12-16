@@ -1,0 +1,3 @@
+Drive link for model.safetensors:
+
+https://drive.google.com/file/d/1zcjqZVLXq0nM7QN65-VnW9QHuo6qqpxe/view?usp=sharing
